@@ -1,6 +1,6 @@
 # OMEGA-50
 
-Six-voice polysynth plugin, with a free editor for the hardware it is modeled on.
+Six-voice polysynth plugin, with a free editor for the hardware it is modeled on and for the FM-1 version.
 
 <img width="1944" height="1271" alt="OMEGA-50 102 screen 150pr" src="https://github.com/user-attachments/assets/b32a7d27-83e2-474b-922f-491b1ea9ceb2" />
 
@@ -11,7 +11,7 @@ own knob in our own panel, with a live drawing of the envelope.
 
 ## The plugin
 
-VST3 and AU, for Windows and macOS. Available at
+VST3 and AU, for Windows and macOS, with versions for Akai MPC and M-VAVE FM-1. Available at
 **[ravegeneration.io](https://ravegeneration.io/products/rave-generation-omega-50)**.
 
 - **Every parameter on a knob.** All 36 tone parameters on one panel in their sections, with each
@@ -38,8 +38,8 @@ In this repository:
 
 ## The editor
 
-A free patch editor for the hardware. It opens OMEGA-50 presets too, so a sound made in the plugin
-can go to a real unit.
+A free patch editor for the hardware, and for OMEGA-50 on the M-VAVE FM-1. It opens OMEGA-50 presets
+too, so a sound made in the plugin can go to a real unit or to the FM-1.
 
 ### Run it
 
@@ -49,8 +49,8 @@ can go to a real unit.
 
 | Platform | File | Size |
 |---|---|---|
-| Windows | [Setup OMEGA-50 Editor v1.0.0.exe](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.0.0.exe) | 114 MB |
-| macOS | [Setup OMEGA-50 Editor v1.0.0.dmg](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.0.0.dmg) | 229 MB, universal |
+| Windows | [Setup OMEGA-50 Editor v1.1.0.exe](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.1.0.exe) | 114 MB |
+| macOS | [Setup OMEGA-50 Editor v1.1.0.dmg](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.1.0.dmg) | 229 MB, universal |
 
 The macOS build is universal, so Apple Silicon and Intel both. It is the same editor in every case.
 
@@ -64,6 +64,8 @@ The macOS build is universal, so Apple Silicon and Intel both. It is the same ed
   the chord memories as .syx.
 - **Sends to the unit.** A single tone, a whole bank of 64 tones or 64 patches, or the 16 chord
   memories, over MIDI, with your own choice of MIDI in, out and channel.
+- **Works live with the FM-1.** Turn a knob in the editor and the FM-1 follows, and the other way round.
+  Its 64 own sounds show in the tone bank, to edit, to save as .syx or to replace with another bank.
 - **Keeps your work.** Leaving with a bank that is not saved or sent asks first.
 
 ## Hardware
@@ -74,6 +76,13 @@ The editor talks to the unit over MIDI with SysEx. To receive a whole bank, set 
 Protect off and Bulk*Load, pick the group (T-a or T-b for tones, P-A or P-B for patches, CM for the
 chord memories), then Write. Sending a bank replaces the 64 tones or patches of that group, so back
 up the unit's own bank first if you want to keep it.
+
+### OMEGA-50 on the M-VAVE FM-1
+
+Connect the FM-1 by USB and open the editor: it finds the FM-1 by itself. The FM-1 needs OMEGA-50
+version 1.1.0 or newer. Assign, Chord and Mono Bend are dimmed, because the FM-1 version does not have
+them. Sending a bank replaces all 64 of your own sounds on the FM-1, so save them as .syx first if you
+want to keep them.
 
 ## Browser support
 
@@ -100,4 +109,5 @@ source: please link to the download rather than re-hosting it.
 Built by [Rave Generation](https://ravegeneration.io).
 
 Roland, MKS-50 and Alpha Juno are trademarks of Roland Corporation. TAL-Pha is a product of TAL
-Software GmbH. This project is not affiliated with, endorsed by, or sponsored by any of them.
+Software GmbH. Akai, MPC, M-VAVE and FM-1 belong to their respective owners. This project is not
+affiliated with, endorsed by, or sponsored by any of them.
