@@ -6,7 +6,7 @@ Six-voice polysynth plugin, with a free editor for the hardware it is modeled on
 
 OMEGA-50 is a six-voice polyphonic synthesizer modeled on the Roland MKS-50, the rack version of the
 Alpha Juno: pulse, sawtooth, sub-oscillator and noise into a high-pass and a resonant low-pass filter,
-one envelope, one LFO and the stereo chorus, with both factory banks. Every parameter sits on its
+one envelope, one LFO and the stereo chorus. Every parameter sits on its
 own knob in our own panel, with a live drawing of the envelope.
 
 ## The plugin
@@ -34,7 +34,7 @@ In this repository:
 | File | What it is |
 |---|---|
 | [OMEGA-50UserManual.pdf](OMEGA-50UserManual.pdf) | The user manual |
-| [OMEGA-50-Presets.zip](OMEGA-50-Presets.zip) | 175 presets: factory banks A and B with 64 tones each, 24 by The Viper, 10 by DJ Isaac and 13 by Catscan |
+| [OMEGA-50-Presets.zip](OMEGA-50-Presets.zip) | 175 presets: factory presets, plus 24 by The Viper, 10 by DJ Isaac and 13 by Catscan |
 
 ## The editor
 
