@@ -49,8 +49,8 @@ too, so a sound made in the plugin can go to a real unit or to the FM-1.
 
 | Platform | File | Size |
 |---|---|---|
-| Windows | [Setup OMEGA-50 Editor v1.1.0.exe](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.1.0.exe) | 114 MB |
-| macOS | [Setup OMEGA-50 Editor v1.1.0.dmg](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.1.0.dmg) | 229 MB, universal |
+| Windows | [Setup OMEGA-50 Editor v1.2.0.exe](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.2.0.exe) | 114 MB |
+| macOS | [Setup OMEGA-50 Editor v1.2.0.dmg](https://omega50.re-style.nl/Setup%20OMEGA-50%20Editor%20v1.2.0.dmg) | 229 MB, universal |
 
 The macOS build is universal, so Apple Silicon and Intel both. It is the same editor in every case.
 
@@ -80,9 +80,8 @@ up the unit's own bank first if you want to keep it.
 ### OMEGA-50 on the M-VAVE FM-1
 
 Connect the FM-1 by USB and open the editor: it finds the FM-1 by itself. The FM-1 needs OMEGA-50
-version 1.1.0 or newer. Assign, Chord and Mono Bend are dimmed, because the FM-1 version does not have
-them. Sending a bank replaces all 64 of your own sounds on the FM-1, so save them as .syx first if you
-want to keep them.
+version 1.1.0 or newer, and 1.2.0 for Assign, Chord and Mono Bend. Sending a bank replaces all 64 of
+your own sounds on the FM-1, so save them as .syx first if you want to keep them.
 
 ## Browser support
 
